@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your surprise</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<div id="gate" class="screen">
+  <h1 id="question"></h1>
+  <div class="choices"><button id="yes">Yes</button><button id="no" class="ghost">No</button></div>
+</div>
+<div id="loader" class="screen" hidden><div class="disc spin"></div><p>Getting your surprise ready…</p></div>
+<main id="home" hidden>
+  <h1>Pick something to open</h1>
+  <div class="shelf">
+    <a href="music.html"><div class="disc"></div>Vinyl disc</a>
+    <a href="collage.html"><div class="mini-film"></div>Film strip</a>
+    <a href="letter.html"><div class="mini-env"></div>Envelope</a>
+    <a href="party.html"><div class="emoji">🎉</div>Party popper</a>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

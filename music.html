@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Music</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="music">
+<main>
+  <h1>Songs that I want you to listen</h1>
+  <div id="record" class="disc big"></div>
+  <p id="song" aria-live="polite"></p>
+  <input id="seek" type="range" value="0" min="0" max="100" aria-label="Song position">
+  <div><button id="prev" class="ghost">Previous</button> <button id="play">Play</button> <button id="next" class="ghost">Next</button></div>
+  <ol id="list"></ol>
+  <audio id="audio"></audio>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
